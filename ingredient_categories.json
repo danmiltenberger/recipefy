@@ -1,0 +1,90 @@
+{
+  "_help": [
+    "Maps grocery-store sections to keywords. Categories are printed in the order listed here (store-walking order).",
+    "Keywords are case-insensitive, ignore accents, and match whole words (plurals work: 'egg' matches 'eggs').",
+    "When several keywords match one ingredient, the one that ends LAST wins (the head noun: 'chicken broth' -> broth),",
+    "and if they end at the same spot the LONGER one wins ('peanut butter' beats 'butter').",
+    "To teach it something new, just add a keyword to the right list. Use a phrase when a single word is ambiguous."
+  ],
+
+  "categories": {
+    "Fresh": [
+      "onion", "red onion", "yellow onion", "white onion", "green onion", "scallion", "shallot", "leek",
+      "garlic", "ginger", "potato", "sweet potato", "yam", "carrot", "celery", "tomato", "cherry tomato",
+      "tomatillo", "cucumber", "lettuce", "romaine", "spinach", "kale", "arugula", "cabbage", "broccoli",
+      "cauliflower", "brussels sprout", "asparagus", "green bean", "bell pepper", "red pepper",
+      "green pepper", "yellow pepper", "orange pepper", "jalapeno", "jalapeno pepper", "serrano",
+      "serrano pepper", "poblano", "poblano pepper", "habanero", "habanero pepper", "chili pepper",
+      "hot pepper", "sweet pepper", "banana pepper", "chile", "mushroom", "zucchini", "squash", "pumpkin",
+      "eggplant", "corn", "beet", "radish", "turnip", "parsnip", "fennel", "artichoke", "okra", "avocado",
+      "lemon", "lime", "lemon juice", "lime juice", "orange", "grapefruit", "apple", "banana", "strawberry",
+      "blueberry", "raspberry", "blackberry", "grape", "pineapple", "mango", "peach", "pear", "plum",
+      "cherry", "melon", "watermelon", "cantaloupe", "kiwi", "pomegranate", "cilantro", "parsley", "basil",
+      "mint", "dill", "chive", "microgreens", "sprouts", "salad", "salad mix", "tofu", "fresh herbs"
+    ],
+
+    "Meat": [
+      "chicken", "chicken breast", "chicken thigh", "chicken wing", "drumstick", "cutlet", "turkey",
+      "turkey breast", "beef", "ground beef", "steak", "sirloin", "ribeye", "flank", "chuck", "brisket",
+      "roast", "pork", "pork chop", "pork loin", "tenderloin", "rib", "bacon", "pancetta", "ham",
+      "prosciutto", "sausage", "bratwurst", "chorizo", "hot dog", "salami", "pepperoni", "lamb", "veal",
+      "duck", "meatball", "deli meat", "lunch meat", "salmon", "shrimp", "cod", "tilapia", "tuna",
+      "halibut", "fish", "fish fillet", "crab", "lobster", "scallop", "mussel", "clam"
+    ],
+
+    "Bakery": [
+      "bread", "bun", "hamburger bun", "hot dog bun", "roll", "dinner roll", "bagel", "tortilla",
+      "pita", "naan", "flatbread", "baguette", "ciabatta", "croissant", "english muffin", "muffin",
+      "sourdough", "brioche", "pizza dough", "pizza crust", "loaf", "toast", "cake", "donut", "doughnut"
+    ],
+
+    "Dairy": [
+      "milk", "whole milk", "skim milk", "buttermilk", "almond milk", "oat milk", "soy milk", "cream",
+      "heavy cream", "whipping cream", "whipped cream", "half and half", "half half", "sour cream",
+      "creme fraiche", "butter", "margarine", "cheese", "cream cheese", "cottage cheese", "goat cheese",
+      "cheddar", "mozzarella", "parmesan", "parmigiano", "feta", "ricotta", "mascarpone", "gouda",
+      "swiss", "provolone", "gruyere", "brie", "monterey jack", "pepper jack", "yogurt", "kefir",
+      "egg", "egg white", "egg yolk"
+    ],
+
+    "Frozen": [
+      "ice cream", "ice", "sorbet", "gelato", "popsicle", "tater tot", "french fries", "hash brown",
+      "puff pastry", "pie crust", "edamame", "dumpling", "potsticker", "frozen"
+    ],
+
+    "Boxes and Cans": [
+      "flour", "cornmeal", "sugar", "brown sugar", "powdered sugar", "cornstarch", "corn starch",
+      "baking powder", "baking soda", "yeast", "cocoa", "chocolate", "chocolate chip", "gelatin",
+      "marshmallow", "sprinkle", "food coloring", "oil", "olive oil", "vegetable oil", "canola oil",
+      "peanut oil", "shortening", "lard", "cooking spray", "vinegar", "rice", "pasta", "spaghetti",
+      "penne", "macaroni", "noodle", "quinoa", "couscous", "oat", "oatmeal", "cereal", "granola",
+      "bean", "lentil", "chickpea", "broth", "stock", "bouillon", "soup", "canned tuna", "sardine",
+      "anchovy", "diced tomato", "crushed tomato", "tomato paste", "tomato sauce", "tomato puree", "paste",
+      "pickle", "dill pickle", "olive", "caper", "relish", "ketchup", "mustard", "mayonnaise", "mayo",
+      "soy sauce", "hot sauce", "sriracha", "worcestershire", "sauce", "salsa", "dressing", "tahini",
+      "honey", "syrup", "maple syrup", "corn syrup", "jam", "jelly", "peanut butter", "almond butter",
+      "peanut", "almond", "walnut", "pecan", "cashew", "pine nut", "raisin", "coconut", "coconut milk",
+      "evaporated milk", "condensed milk", "cracker", "chip", "tortilla chip", "pretzel", "popcorn",
+      "breadcrumbs", "crumb", "panko", "taco shell", "pie filling", "coffee", "tea", "juice"
+    ],
+
+    "Spices": [
+      "salt", "kosher salt", "sea salt", "celery salt", "pepper", "black pepper", "white pepper",
+      "ground pepper", "cracked pepper", "peppercorn", "lemon pepper", "cayenne", "cayenne pepper",
+      "red pepper flake", "crushed red pepper", "paprika", "smoked paprika", "garlic powder",
+      "onion powder", "chili powder", "chile powder", "curry powder", "garam masala", "cumin",
+      "coriander", "turmeric", "cinnamon", "nutmeg", "clove", "allspice", "ground ginger", "cardamom",
+      "saffron", "oregano", "thyme", "rosemary", "sage", "bay leaf", "bay leaves", "dried basil",
+      "dried parsley", "dried dill", "dried mint", "dried chive", "italian seasoning", "seasoning",
+      "taco seasoning", "old bay", "dry mustard", "mustard powder", "mustard seed", "sesame seed",
+      "celery seed", "fennel seed", "caraway", "poppy seed", "vanilla", "vanilla extract", "extract",
+      "msg"
+    ]
+  },
+
+  "modifiers": [
+    {"word": "frozen", "category": "Frozen"},
+    {"word": "canned", "category": "Boxes and Cans"},
+    {"word": "fresh",  "category": "Fresh", "only_from": ["Spices"]}
+  ]
+}

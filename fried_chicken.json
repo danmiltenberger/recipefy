@@ -1,0 +1,98 @@
+{
+  "title": "Extra-Crunchy Fried Chicken Sandwiches",
+  "source": "The Food Lab pg 876, J. Kenji López-Alt",
+  "timing": "4–12 hours marinating",
+  "yield": "6 sandwiches",
+  "ingredients": [
+    "Chicken breast (boneless skinless), 3",
+    "Buttermilk, 1 c (or Milk, 1 c)",
+    "Lemon juice, 1 T (if using milk)",
+    "Egg, 1",
+    "Hamburger buns, 6",
+    "Dill pickle spears or chips, jar",
+    "All purpose flour, 1 1/2 c",
+    "Cornstarch, 1/2 c",
+    "Baking powder, 1 t",
+    "Paprika, 2 T",
+    "Black pepper, 2 T",
+    "Garlic powder, 2 t",
+    "Dried oregano, 2 t",
+    "Cayenne pepper, 1/2 t",
+    {
+      "name": "Vegetable shortening or peanut oil, 6 c",
+      "note": "optionally 5 1/2 c with bacon grease 1/2 c"
+    }
+  ],
+  "equipment": [
+    "Parchment paper",
+    "Ziplock bag, gallon sized",
+    "Dutch oven"
+  ],
+  "steps": [
+    {
+      "text": "**Spice Mixture:** In a small deli container (or other bowl with a lid), combine",
+      "duration": 5,
+      "ingredients": [
+        "Paprika, 2 T",
+        "Black pepper, 2 T",
+        "Garlic powder, 2 t",
+        "Dried oregano, 2 t",
+        "Cayenne pepper, 1/2 t"
+      ]
+    },
+    {
+      "text": "**Marinade:** In a gallon sized plastic bag (or bowl), combine",
+      "duration": 10,
+      "ingredients": [
+        "Buttermilk, 1 c (or Milk 1 c and 1 T lemon juice)",
+        "Egg, 1, beaten",
+        "Salt, 1 T",
+        "Spice Mixture, 2 T",
+        "Chicken breast cutlets, 6 (cut breasts in half)"
+      ]
+    },
+    {
+      "text": "Marinate for 4 hours and up to overnight",
+      "duration": 240
+    },
+    {
+      "text": "In a large Dutch oven, heat the shortening or oil (6 c) to 375°F",
+      "duration": 15
+    },
+    {
+      "text": "**Coating:** In a large bowl, mix together",
+      "duration": 5,
+      "ingredients": [
+        "All purpose flour, 1 1/2 c",
+        "Cornstarch, 1/2 c",
+        "Baking powder, 1 t",
+        "Salt, 2 t",
+        "Spice Mixture, remaining",
+        "Marinade, 3 T"
+      ]
+    },
+    {
+      "text": "For each chicken cutlet,",
+      "duration": 20,
+      "substeps": [
+        "Take it out of the bag, let excess marinade drip back into the bag",
+        "Put into flour mixture and toss to coat",
+        "Press with hands to help the coating stick",
+        "Shake cutlet to remove excess coating (or use a fine mesh strainer)",
+        "Place carefully into the frying oil, turn occasionally until golden brown (~4 min)"
+      ]
+    },
+    {
+      "text": "**Clean Up:** before the frying liquid solidifies,",
+      "duration": 10,
+      "substeps": [
+        "Tape a piece of parchment paper to make a funnel on the Dutch oven",
+        "Pour frying oil into jars to reuse"
+      ]
+    }
+  ],
+  "note": {
+    "title": "Note – Reusing frying oil",
+    "text": "Oil can be reused 6–8 times (pg 856), but light breadings like flour can cause the oil to have a shorter life span. Reuse approx. 4 times."
+  }
+}
